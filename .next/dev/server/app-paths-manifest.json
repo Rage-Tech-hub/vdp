@@ -1,0 +1,9 @@
+{
+  "/about/page": "app/about/page.js",
+  "/api/slots/route": "app/api/slots/route.js",
+  "/contact/page": "app/contact/page.js",
+  "/manifest.webmanifest/route": "app/manifest.webmanifest/route.js",
+  "/news/page": "app/news/page.js",
+  "/offers/page": "app/offers/page.js",
+  "/page": "app/page.js"
+}

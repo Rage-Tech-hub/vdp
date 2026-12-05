@@ -1,0 +1,12 @@
+{
+  "app": {
+    "[project]/src/app/about/page": [],
+    "[project]/src/app/contact/page": [],
+    "[project]/src/app/news/page": [],
+    "[project]/src/app/offers/page": [],
+    "[project]/src/app/page": []
+  },
+  "appUsingSizeAdjust": false,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}
